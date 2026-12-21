@@ -1,7 +1,4 @@
 # UWay
-A visual workspace for connected ideas, planning and knowledge organization.
-
-# UWay
 
 **A visual workspace for organizing ideas, projects, and connected information.**
 
