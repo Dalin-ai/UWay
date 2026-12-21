@@ -1,3 +1,6 @@
+<img width="1920" height="1019" alt="Uway" src="https://github.com/user-attachments/assets/df0ba151-cec1-43ed-bd05-86900075e5f4" />
+
+
 # UWay
 
 **A visual workspace for organizing ideas, projects, and connected information.**
@@ -37,7 +40,6 @@ UWay is distributed under the **GNU General Public License v3.0 (GPL-3.0)**.
 See the [LICENSE](LICENSE) file for details.
 
 ---
-<img width="1920" height="1019" alt="Uway" src="https://github.com/user-attachments/assets/703e1dc7-8a1b-4446-b55b-cbba4e68d9fc" />
 
 
 # UWay
